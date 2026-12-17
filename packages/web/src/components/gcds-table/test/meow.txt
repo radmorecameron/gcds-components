@@ -1,0 +1,64 @@
+# 📝 Summary | Résumé
+
+This PR switched to the enhanced colour contrast rule from axe in most places (table doesn't pass the enhanced contrast).
+https://www.w3.org/WAI/WCAG21/Understanding/contrast-enhanced#rationale-for-the-ratios-chosen
+
+## 🧩 Related Issues | Cartes liées
+Related: #942 (the contrast support)
+
+## 🧪 Test instructions | Instructions pour tester la modification
+
+_TODO: Replace the instructions below as needed. Describe any steps needed to verify the change(s) work as expected._
+
+
+1) Validate the change
+- [ ] Checkout this branch
+- [ ] Run `npm install` (if needed)
+- [ ] `cd packages/web`
+- [ ] `npm run build
+- [ ] `npm run test:e2e`
+
+## ✍️ Author checklist | Liste de vérification de l'auteur
+
+**Choose one:**
+
+- [x] This PR does not introduce changes that need to be published on NPM (use `chore:`, `docs:`, `ci:`)
+
+**Breaking changes flag:**
+- [x] This PR does not break existing functionality. I have completely tested the functionality of these changes.
+- [x] This PR does not introduce any changes to component names, properties, values, or behaviour.
+
+**Ready for review: (all items must be checked)**
+- [x] I have checked accessiblity and ensured all accessiblity tests pass.
+- [x] Test instructions are clear and reproducible.
+
+
+## 🧐 Reviewer checklist | Liste de vérification du réviseur
+
+**Developer checklist**
+
+For PRs that are complex, in lieu of a simple approval or an "LGTM" ✅, paste the following info with your approval:
+- [ ] I have tested the changes and functionality using the test instructions.
+- [ ] I have confirmed test coverage is adequate.
+- [ ] I have reviewed the code for clarity, maintainability and potential issues.
+
+**Design checklist (if needed)**
+
+For designers, include the following info with your approval:
+
+- [ ] I have tested the changes and functionality using the test instructions.
+- [ ] The changes meet design expectations and align with the design system.
+- [ ] Any design inconsistencies have been raised on slack or tracked via an issue.
+
+**Content checklist (if needed)**
+
+For content, include the following info with your approval:
+
+- [ ] I understand the context and intent of the content changes.
+- [ ] I have reviewed all content for clarity, readability, and tone.
+- [ ] I have reviewed English and French content for accuracy and parity.
+
+## ⚠️ Impact/Risks | Risques
+
+_Optional: Use this section to highlight any potential implcations, risks or important notes for reviewers or maintainers, i.e. breaking changes, performance implications, dependency updates, etc._
+_Highlight any deprecation notices here_
